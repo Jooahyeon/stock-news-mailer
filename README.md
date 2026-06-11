@@ -1,4 +1,4 @@
-# 📈 주식 투자자용 뉴스 메일러 (stock-news-mailer)
+# 📈 경제뉴스 메일러 (stock-news-mailer)
 
 경제·금융 뉴스를 매일 아침 자동으로 수집해 카드형 HTML 메일로 발송하는 Python 프로그램입니다.
 
