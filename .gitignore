@@ -1,0 +1,13 @@
+# 환경변수 (민감 정보)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 로그
+*.log
